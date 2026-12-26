@@ -4,11 +4,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function panelForHash() {
         const id = decodeURIComponent(window.location.hash.slice(1));
-        const target = id && document.getElementById(id);
+        const target = id ? document.getElementById(id) : null;
         return target?.closest('.tab-panel') || panels[0];
     }
 
-    function activateFromHash() {
+    function activateFromHash(scrollToTarget = true) {
         const activePanel = panelForHash();
         panels.forEach(panel => {
             panel.hidden = panel !== activePanel;
@@ -21,12 +21,22 @@ document.addEventListener('DOMContentLoaded', () => {
         document.documentElement.classList.add('tabs-ready');
 
         const target = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
-        if (target && target !== activePanel) {
+        if (scrollToTarget && target && target !== activePanel) {
             requestAnimationFrame(() => target.scrollIntoView());
         }
     }
 
     tabs.forEach((tab, index) => {
+        tab.addEventListener('click', event => {
+            if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+            event.preventDefault();
+            const hash = tab.getAttribute('href');
+            if (window.location.hash !== hash) {
+                window.history.pushState(null, '', hash);
+            }
+            activateFromHash(false);
+        });
+
         tab.addEventListener('keydown', event => {
             let nextIndex;
             if (event.key === 'ArrowRight') nextIndex = (index + 1) % tabs.length;
@@ -40,6 +50,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    window.addEventListener('hashchange', activateFromHash);
+    window.addEventListener('hashchange', () => activateFromHash());
+    window.addEventListener('popstate', () => activateFromHash());
     activateFromHash();
 });
