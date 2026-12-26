@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Radek - Official Artist Page</title>
-    <meta name="description" content="Radek - Original instrumental rock music. Rock Majesty and One Beautiful Day in Litomyšl out now.">
+    <meta name="description" content="Radek - Original instrumental rock music, including Rock Majesty and One Beautiful Day in Litomyšl.">
     <meta property="og:title" content="Radek - Official Artist Page">
-    <meta property="og:description" content="Original instrumental rock music. Rock Majesty and One Beautiful Day in Litomyšl out now.">
+    <meta property="og:description" content="Original instrumental rock music, including Rock Majesty and One Beautiful Day in Litomyšl.">
     <meta property="og:image" content="images/hero.jpg">
     <meta property="og:type" content="music.song">
     <link rel="icon" type="image/svg+xml" href="favicon.svg?v=3">
@@ -15,7 +15,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=29">
+    <link rel="stylesheet" href="style.css?v=31">
 </head>
 <body>
     <div class="lang-toggle">
@@ -58,13 +58,25 @@
                     </div>
                 </div>
 
-                <!-- Two-column layout for desktop -->
-                <div class="hero-columns">
-                    <!-- Left Column: Out Now -->
-                    <div class="hero-column-left">
-                        <!-- SECTION 2: Out Now - One Beautiful Day -->
+            </div>
+        </div>
+
+        <nav class="page-tabs" aria-label="Explore Radek" role="tablist">
+            <a id="tab-songs" class="page-tab" href="#songs" role="tab" aria-controls="songs" aria-selected="true" data-i18n="navHome">Home</a>
+            <a id="tab-folded" class="page-tab" href="#folded-galaxies" role="tab" aria-controls="folded-galaxies" aria-selected="false" data-i18n="navFolded">Folded Galaxies</a>
+            <a id="tab-journey" class="page-tab" href="#journey" role="tab" aria-controls="journey" aria-selected="false" data-i18n="navJourney">The Journey</a>
+            <a id="tab-rig" class="page-tab" href="#guitar-rig" role="tab" aria-controls="guitar-rig" aria-selected="false" data-i18n="navRig">Guitar Rig</a>
+        </nav>
+
+        <section id="songs" class="tab-panel songs-panel" role="tabpanel" aria-labelledby="tab-songs">
+            <header class="panel-heading">
+                <p class="panel-eyebrow" data-i18n="songsEyebrow">Original music</p>
+                <h2 data-i18n="songsHeading">My Songs</h2>
+            </header>
+            <div class="songs-grid">
+                        <!-- One Beautiful Day in Litomyšl -->
                         <div class="release-section release-section-out" id="one-beautiful-day">
-                            <div class="section-badge badge-out" data-i18n="outNow">Out Now</div>
+                            <div class="section-badge badge-out">2025</div>
                             <h2 class="section-title">One Beautiful Day in Litomyšl</h2>
                             <p class="release-subtitle" data-i18n="subtitleOneBeautifulDay">With an enchanting and gorgeous woman.</p>
                             <div class="stream-links">
@@ -89,9 +101,9 @@
                             </div>
                         </div>
 
-                        <!-- SECTION 3: Out Now - Rock Majesty -->
+                        <!-- Rock Majesty -->
                         <div class="release-section release-section-out" id="rock-majesty">
-                            <div class="section-badge badge-out" data-i18n="outNow">Out Now</div>
+                            <div class="section-badge badge-out">2025</div>
                             <h2 class="section-title">Rock Majesty</h2>
                             <p class="release-subtitle" data-i18n="subtitleRockMajesty">A tribute to rock music and rock guitar.</p>
                             <div class="stream-links">
@@ -115,40 +127,38 @@
                                 </a>
                             </div>
                         </div>
-                    </div>
+            </div>
+        <section id="radek-plays" class="plays-section" aria-labelledby="plays-heading">
+            <div class="plays-feature">
+                <p class="panel-eyebrow" data-i18n="playsEyebrow">The next chapter · 2027</p>
+                <h2 id="plays-heading" data-i18n="playsHeading">Radek Plays</h2>
+                <p class="plays-intro" data-i18n="playsIntro">In 2027, I want to explore my own sound, my style of playing, and what I can express through the guitar. There are still songs I want to learn. Learning and recording them feels like an important part of becoming the guitarist I want to be. Radek Plays is where I’ll share those recordings and discover what they bring to my own musical voice.</p>
+            </div>
+            <div class="recordings-section">
+                <h3 id="recordings-heading" data-i18n="playsListTitle">Recordings</h3>
+                <ol class="recording-list" aria-labelledby="recordings-heading"></ol>
+                <p class="recordings-empty" data-i18n="playsEmpty">The first recordings will appear here as they are finished.</p>
+            </div>
+        </section>
 
-                    <!-- Right Column: Featured Release -->
-                    <div class="hero-column-right">
+        </section>
+
+        <section id="folded-galaxies" class="tab-panel folded-panel" role="tabpanel" aria-labelledby="tab-folded">
+            <header class="panel-heading">
+                <p class="panel-eyebrow" data-i18n="foldedEyebrow">An album from the past, rebuilt in 2025</p>
+                <h2>Folded Galaxies</h2>
+            </header>
+            <div class="journey-album">
                         <div class="release-section">
-                            <h2 class="section-title">Folded Galaxies</h2>
                             <p class="section-subtitle" data-i18n="albumLabel">Album</p>
                             <div class="spotify-embed">
-                                <iframe style="border-radius:12px" src="https://open.spotify.com/embed/album/4lOjakuL7ywE8u8ZcNCM1V?utm_source=generator&theme=0" width="100%" height="500" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                                <iframe style="border-radius:12px" src="https://open.spotify.com/embed/album/4lOjakuL7ywE8u8ZcNCM1V?utm_source=generator&theme=0" width="100%" height="352" title="Folded Galaxies on Spotify" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
                             </div>
                         </div>
-                    </div>
-                </div>
             </div>
-        </div>
-
-        <section class="history-section">
-            <h2 class="history-title" data-i18n="theJourney">The Journey</h2>
-
-            <div class="timeline">
-                <!-- 1993-1994: Light in the Darkness -->
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-date">1993 - 1994</div>
-                    <div class="timeline-content">
-                        <h3 data-i18n="litdTitle">Light in the Darkness</h3>
-                        <p class="timeline-subtitle">Světlo ve tmě</p>
-                        <p data-i18n="litdDesc">The beginning of the musical journey. First steps on stage as a guitarist.</p>
-                        <ul class="timeline-events">
-                            <li><span class="event-date">Dec 1993</span> <span data-i18n="litdEvent1">Terč - opening for Memory of Jesus</span></li>
-                            <li><span class="event-date">May 1994</span> <span data-i18n="litdEvent2">Golf club</span></li>
-                        </ul>
+            <div class="folded-story">
                         <div class="album-note">
-                            <h4 class="album-note-title">Folded Galaxies</h4>
+                            <h3 class="album-note-title" data-i18n="foldedStory">The story</h3>
                             <img src="images/history/folded-galaxies-cover.jpg" alt="Folded Galaxies" class="album-note-cover">
                             <p class="timeline-note" data-i18n="litdNote" data-i18n-html>The songs on this album originated as demos recorded in the late 1990s with the band Light in the Darkness. In 2025, I revisited these recordings, rebuilt them from the ground up, and completed them with new lyrics and vocals. Bringing them back felt like opening an old jacket and finding a galaxy hidden in the fold. Deep thanks to Víťa and Michal, who co-created the original demos and kindly agreed to their reuse and transformation into this album.</p>
                         </div>
@@ -172,6 +182,29 @@
                                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12.012 3.992L8.008 7.996 4.004 3.992 0 7.996 4.004 12l4.004-4.004L12.012 12l-4.004 4.004 4.004 4.004 4.004-4.004L12.012 12l4.004-4.004-4.004-4.004zM16.042 7.996l3.979-3.979L24 7.996l-3.979 3.979z"/></svg>
                             </a>
                         </div>
+            </div>
+        </section>
+
+        <section id="journey" class="tab-panel journey-panel" role="tabpanel" aria-labelledby="tab-journey">
+            <header class="panel-heading">
+                <p class="panel-eyebrow" data-i18n="journeyEyebrow">Music and memories</p>
+                <h2 data-i18n="theJourney">The Journey</h2>
+            </header>
+        <section class="history-section">
+            <div class="timeline">
+                <!-- 1993-1994: Light in the Darkness -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-date">1993 - 1994</div>
+                    <div class="timeline-content">
+                        <h3 data-i18n="litdTitle">Light in the Darkness</h3>
+                        <p class="timeline-subtitle">Světlo ve tmě</p>
+                        <p data-i18n="litdDesc">The beginning of the musical journey. First steps on stage as a guitarist.</p>
+                        <ul class="timeline-events">
+                            <li><span class="event-date">Dec 1993</span> <span data-i18n="litdEvent1">Terč - opening for Memory of Jesus</span></li>
+                            <li><span class="event-date">May 1994</span> <span data-i18n="litdEvent2">Golf club</span></li>
+                        </ul>
+                        <p class="timeline-album-link" data-i18n="litdAlbumLink" data-i18n-html>These early demos later became <a href="#folded-galaxies">Folded Galaxies</a>.</p>
                     </div>
                 </div>
 
@@ -285,9 +318,20 @@
                         <p data-i18n="extremeDesc" data-i18n-html>When Extreme released Pornograffitti in 1990, it struck me like a bolt from the blue. I was already holding a guitar in my hands, but this album felt as though it arrived from another world. Its sound opened a door I didn't yet know how to walk through, and it quietly set the course of my future as a guitarist. The songs were fiercely demanding, far beyond what I could play at the time, yet they became a distant summit rather than an obstacle. I promised myself I would return to them one day. Years later, that day has come. I am now slowly shaping my abilities, polishing patience and precision, step by step, note by note. The journey will end in recording these songs, as a tribute to the album that changed everything. At its heart stands Nuno Bettencourt, whose guitar voice became my lifelong compass — so much so that I now play the same guitar, chasing echoes of the sound that first lit the spark.</p>
                     </div>
                 </div>
+                <div class="timeline-item timeline-next">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-date">2027</div>
+                    <div class="timeline-content">
+                        <h3><a href="#radek-plays" data-i18n="playsHeading">Radek Plays</a></h3>
+                        <p data-i18n="playsTimeline">Recording the songs I love as the next step toward my own musical expression.</p>
+                    </div>
+                </div>
             </div>
         </section>
 
+        </section>
+
+        <section id="guitar-rig" class="tab-panel rig-panel" role="tabpanel" aria-labelledby="tab-rig">
         <section class="gear-section">
             <h2 class="gear-title" data-i18n="guitarRig">Guitar Rig</h2>
             <div class="gear-grid">
@@ -401,14 +445,17 @@
             </div>
         </section>
 
+        </section>
+
         <footer>
             <div class="visits-counter">
                 <img src="https://visitor-badge.laobi.icu/badge?page_id=radek.band" alt="Visitor count" class="visits-badge" width="82" height="20">
             </div>
-            <p data-i18n="copyright">&copy; 2026 Radek. All rights reserved.</p>
+            <p data-i18n="copyright">&copy; 2027 Radek. All rights reserved.</p>
         </footer>
     </main>
 
     <script src="translations.js"></script>
+    <script src="tabs.js"></script>
 </body>
 </html>
