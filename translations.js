@@ -2,13 +2,30 @@ const translations = {
     en: {
         // Meta
         pageTitle: "Radek - Official Artist Page",
-        metaDescription: "Radek - Original instrumental rock music. Rock Majesty and One Beautiful Day in Litomyšl out now.",
+        metaDescription: "Radek - Original instrumental rock music, including Rock Majesty and One Beautiful Day in Litomyšl.",
         ogTitle: "Radek - Official Artist Page",
-        ogDescription: "Original instrumental rock music. Rock Majesty and One Beautiful Day in Litomyšl out now.",
+        ogDescription: "Original instrumental rock music, including Rock Majesty and One Beautiful Day in Litomyšl.",
 
         // Hero
         streamEverywhere: "Listen Everywhere",
-        releaseInfo: "Out Now | Available on 23 platforms",
+        navSongs: "Original Songs",
+        navHome: "Home",
+        navPlays: "Radek Plays · 2027",
+        navFolded: "Folded Galaxies",
+        navJourney: "The Journey",
+        navRig: "Guitar Rig",
+        songsEyebrow: "Original music",
+        songsHeading: "My Songs",
+        playsEyebrow: "The next chapter · 2027",
+        playsHeading: "Radek Plays",
+        playsIntro: "In 2027, I want to explore my own sound, my style of playing, and what I can express through the guitar. There are still songs I want to learn. Learning and recording them feels like an important part of becoming the guitarist I want to be. Radek Plays is where I’ll share those recordings and discover what they bring to my own musical voice.",
+        playsListTitle: "Recordings",
+        playsEmpty: "The first recordings will appear here as they are finished.",
+        playsTimeline: "Recording the songs I love as the next step toward my own musical expression.",
+        journeyEyebrow: "Music and memories",
+        foldedEyebrow: "An album from the past, rebuilt in 2025",
+        foldedStory: "The story",
+        releaseInfo: "Available on 23 platforms",
         ctaSpotify: "Spotify",
         ctaYTMusic: "YouTube Music",
         ctaApple: "Apple Music",
@@ -24,7 +41,6 @@ const translations = {
 
         // Release Sections
         newRelease: "New Release",
-        outNow: "Out Now",
         albumLabel: "Nostalgia EP",
         subtitleOneBeautifulDay: "With an enchanting and gorgeous woman.",
         subtitleRockMajesty: "A tribute to rock music and rock guitar.",
@@ -43,6 +59,7 @@ const translations = {
         // Timeline - Light in the Darkness
         litdTitle: "Light in the Darkness",
         litdDesc: "The beginning of the musical journey. First steps on stage as a guitarist.",
+        litdAlbumLink: "These early demos later became <a href=\"#folded-galaxies\">Folded Galaxies</a>.",
         litdEvent1: "Terč - opening for Memory of Jesus",
         litdEvent2: "Golf club",
         litdNote: "The songs on this album originated as demos recorded in the late 1990s with the band Light in the Darkness. In 2025, I revisited these recordings, rebuilt them from the ground up, and completed them with new lyrics and vocals. Bringing them back felt like opening an old jacket and finding a galaxy hidden in the fold. Deep thanks to Víťa and Michal, who co-created the original demos and kindly agreed to their reuse and transformation into this album.",
@@ -85,18 +102,35 @@ const translations = {
         extremeDesc: "When Extreme released Pornograffitti in 1990, it struck me like a bolt from the blue. I was already holding a guitar in my hands, but this album felt as though it arrived from another world. Its sound opened a door I didn't yet know how to walk through, and it quietly set the course of my future as a guitarist. The songs were fiercely demanding, far beyond what I could play at the time, yet they became a distant summit rather than an obstacle. I promised myself I would return to them one day. Years later, that day came. I shaped my abilities, polished patience and precision, step by step, note by note. My dream was to record these songs and release them on YouTube as a tribute to the album that changed everything.<br><br>Reality had other plans — copyright belongs to band members, lyricists, mixers, producers, and more. Even my original idea of extracting the guitar parts, re-recording them myself, and releasing them publicly—even for free and without monetization—proved impossible.<br><br>But I did it anyway, in Logic Pro, just for myself. The tribute lives on in private — a personal victory, a circle finally closed. At its heart stands Nuno Bettencourt, whose guitar voice became my lifelong compass — so much so that I now play the same guitar, chasing echoes of the sound that first lit the spark.",
         // Footer
         totalVisits: "Total visits:",
-        copyright: "© 2026 Radek. All rights reserved."
+        copyright: "© 2027 Radek. All rights reserved."
     },
     cs: {
         // Meta
         pageTitle: "Radek - Oficiální stránka umělce",
-        metaDescription: "Radek - Originální instrumentální rocková hudba. Rock Majesty a One Beautiful Day in Litomyšl právě vyšlo.",
+        metaDescription: "Radek - Originální instrumentální rocková hudba včetně skladeb Rock Majesty a One Beautiful Day in Litomyšl.",
         ogTitle: "Radek - Oficiální stránka umělce",
-        ogDescription: "Originální instrumentální rocková hudba. Rock Majesty a One Beautiful Day in Litomyšl právě vyšlo.",
+        ogDescription: "Originální instrumentální rocková hudba včetně skladeb Rock Majesty a One Beautiful Day in Litomyšl.",
 
         // Hero
         streamEverywhere: "Poslouchej všude",
-        releaseInfo: "Právě vyšlo | K dispozici na 23 platformách",
+        navSongs: "Vlastní skladby",
+        navHome: "Úvod",
+        navPlays: "Radek hraje · 2027",
+        navFolded: "Folded Galaxies",
+        navJourney: "Příběh",
+        navRig: "Kytarová výbava",
+        songsEyebrow: "Vlastní hudba",
+        songsHeading: "Moje skladby",
+        playsEyebrow: "Další kapitola · 2027",
+        playsHeading: "Radek hraje",
+        playsIntro: "V roce 2027 chci hledat svůj vlastní zvuk, styl hry a to, co dokážu kytarou vyjádřit. Pořád jsou tu skladby, které se chci naučit. Jejich zvládnutí a nahrání je pro mě důležitou součástí cesty ke kytaristovi, kterým chci být. V projektu Radek hraje se o tyto nahrávky podělím a budu zjišťovat, jak ovlivňují můj vlastní hudební projev.",
+        playsListTitle: "Nahrávky",
+        playsEmpty: "První nahrávky se tu objeví, až budou hotové.",
+        playsTimeline: "Nahrávám skladby, které mám rád, jako další krok k vlastnímu hudebnímu výrazu.",
+        journeyEyebrow: "Hudba a vzpomínky",
+        foldedEyebrow: "Album z minulosti, nově nahrané v roce 2025",
+        foldedStory: "Příběh alba",
+        releaseInfo: "K dispozici na 23 platformách",
         ctaSpotify: "Spotify",
         ctaYTMusic: "YouTube Music",
         ctaApple: "Apple Music",
@@ -112,7 +146,6 @@ const translations = {
 
         // Release Sections
         newRelease: "Novinka",
-        outNow: "Právě vyšlo",
         albumLabel: "Vzpomínkové EP",
         subtitleOneBeautifulDay: "S okouzlující a nádhernou ženou.",
         subtitleRockMajesty: "Pocta rockové hudbě a rockové kytaře.",
@@ -131,6 +164,7 @@ const translations = {
         // Timeline - Light in the Darkness
         litdTitle: "Light in the Darkness",
         litdDesc: "Začátek hudební cesty. První kroky na pódiu jako kytarista.",
+        litdAlbumLink: "Z těchto raných dem později vzniklo album <a href=\"#folded-galaxies\">Folded Galaxies</a>.",
         litdEvent1: "Terč - předkapela Memory of Jesus",
         litdEvent2: "Golf club",
         litdNote: "Skladby na tomto albu vznikly jako dema nahraná koncem 90. let s kapelou Light in the Darkness. V roce 2025 jsem se k těmto nahrávkám vrátil, přestavěl je od základů a dokončil s novými texty a vokály. Jejich oživení bylo jako otevřít starou bundu a najít v záhybu ukrytou galaxii. Velké díky Víťovi a Michalovi, kteří se podíleli na původních demech a laskavě souhlasili s jejich použitím a přeměnou v toto album.",
@@ -173,7 +207,7 @@ const translations = {
         extremeDesc: "Když v roce 1990 vyšlo album Pornograffitti od Extreme, zasáhlo mě jako blesk z čistého nebe. Už jsem sice držel kytaru v rukou, ale tahle deska jako by přišla z jiného světa. Její zvuk otevřel dveře, kterými jsem ještě neuměl projít, a potichu určil směr mé budoucnosti jako kytaristy. Skladby byly nesmírně náročné, daleko za hranicemi mých tehdejších možností, přesto se staly vzdáleným vrcholem, nikoli překážkou. Slíbil jsem si, že se k nim jednou vrátím. Po letech ten den nastal. Piloval jsem svůj um, trpělivost a přesnost, krok za krokem, notu za notou. Mým snem bylo tyto skladby nahrát a zveřejnit na YouTube jako poctu albu, které změnilo vše.<br><br>Realita měla jiné plány — autorská práva patří členům kapely, textařům, zvukařům, producentům a dalším. Ani můj původní nápad extrahovat kytarové party, nahrát je sám a zveřejnit—byť zdarma a bez monetizace—se neukázal jako možný.<br><br>Ale stejně jsem to udělal, v Logic Pro, jen pro sebe. Pocta žije dál v soukromí — osobní vítězství, konečně uzavřený kruh. V jeho srdci stojí Nuno Bettencourt, jehož kytarový hlas se stal mým celoživotním kompasem — natolik, že nyní hraji na stejnou kytaru a hledám ozvěny zvuku, který poprvé zažehl jiskru.",
         // Footer
         totalVisits: "Celkem návštěv:",
-        copyright: "© 2026 Radek. Všechna práva vyhrazena."
+        copyright: "© 2027 Radek. Všechna práva vyhrazena."
     }
 };
 

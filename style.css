@@ -1419,3 +1419,282 @@ footer p {
         font-size: 0.7rem;
     }
 }
+
+/* Short landing view and section navigation */
+.hero {
+    min-height: 290px;
+    padding: 3.5rem 1rem 2.5rem;
+}
+
+.hero-content {
+    padding: 1rem;
+}
+
+.artist-name {
+    margin-bottom: 0.25rem;
+}
+
+.stream-everywhere {
+    margin-bottom: 0;
+}
+
+.page-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 0.6rem;
+    max-width: 1120px;
+    margin: -0.75rem auto 0;
+    padding: 0 1rem 1.5rem;
+    position: relative;
+    z-index: 20;
+}
+
+.page-tab {
+    flex: 1;
+    max-width: 340px;
+    padding: 0.9rem 1.2rem;
+    border: 1px solid rgba(70, 147, 255, 0.3);
+    border-radius: 8px;
+    background: #111822;
+    color: #d9e5f5;
+    font: 600 1rem 'Oswald', sans-serif;
+    letter-spacing: 0.04em;
+    text-align: center;
+    text-decoration: none;
+    transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.page-tab:hover,
+.page-tab[aria-selected="true"] {
+    background: #153b73;
+    border-color: var(--accent-blue);
+    color: #fff;
+}
+
+.page-tab:hover {
+    transform: translateY(-2px);
+}
+
+.page-tab:focus-visible,
+.stream-link:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+}
+
+.tab-panel {
+    max-width: 1200px;
+    min-height: 320px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem 4rem;
+}
+
+.tab-panel[hidden] {
+    display: none;
+}
+
+.panel-heading {
+    margin: 0 auto 1.5rem;
+    text-align: center;
+}
+
+.panel-eyebrow {
+    color: var(--accent-blue);
+    font: 600 0.85rem 'Oswald', sans-serif;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.panel-heading h2,
+.plays-feature h2 {
+    font: 700 clamp(2rem, 5vw, 3.4rem) 'Oswald', sans-serif;
+    line-height: 1.15;
+}
+
+.panel-heading h2 span:first-child {
+    color: var(--text-muted);
+}
+
+.songs-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.songs-grid .release-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 225px;
+    margin: 0;
+    padding: 1.75rem 1.25rem;
+    background: linear-gradient(145deg, rgba(0, 81, 195, 0.24), rgba(6, 16, 33, 0.95));
+    border-color: rgba(70, 147, 255, 0.65);
+    box-shadow: 0 15px 40px rgba(0, 60, 130, 0.13);
+}
+
+.songs-grid .section-title {
+    font-size: clamp(1.7rem, 3vw, 2.4rem);
+}
+
+.plays-section {
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr;
+    gap: 2.5rem;
+    margin-top: 2rem;
+    padding: clamp(1.5rem, 4vw, 3rem);
+    border: 1px solid rgba(212, 175, 55, 0.55);
+    border-radius: 12px;
+    background: linear-gradient(120deg, #292411, #161b24 70%);
+}
+
+.plays-section .panel-eyebrow {
+    color: #e6c76d;
+}
+
+.plays-feature h2 {
+    margin: 0.3rem 0 1rem;
+}
+
+.plays-intro {
+    max-width: 680px;
+    color: #e3e3de;
+    font-size: 1.03rem;
+}
+
+.recordings-section {
+    align-self: center;
+    padding: 1.4rem;
+    border-left: 1px solid rgba(212, 175, 55, 0.4);
+}
+
+.recordings-section h3 {
+    margin-bottom: 0.6rem;
+    font: 600 1.5rem 'Oswald', sans-serif;
+}
+
+.recording-list:not(:empty) + .recordings-empty {
+    display: none;
+}
+
+.recordings-empty {
+    color: #c5c2b8;
+}
+
+.journey-album {
+    max-width: 580px;
+    margin: 0 auto 2rem;
+}
+
+.journey-album .release-section {
+    margin: 0;
+}
+
+.folded-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: start;
+    gap: 1.5rem;
+}
+
+.folded-panel .panel-heading {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+}
+
+.folded-panel .journey-album {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}
+
+.folded-story {
+    padding: 1.5rem;
+    border: 1px solid rgba(70, 147, 255, 0.2);
+    border-radius: 12px;
+    background: rgba(10, 10, 10, 0.6);
+}
+
+.folded-story .album-note {
+    margin: 0 0 1.5rem;
+}
+
+.folded-story .timeline-note {
+    color: #d0d0d0;
+    font-style: normal;
+    opacity: 1;
+}
+
+.folded-story .stream-links {
+    justify-content: flex-start;
+}
+
+.timeline-album-link a {
+    color: var(--accent-blue);
+}
+
+.journey-panel .history-section,
+.rig-panel .gear-section {
+    padding-left: 0;
+    padding-right: 0;
+    background: transparent;
+}
+
+.timeline-next .timeline-marker {
+    background: #d4af37;
+    box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.2);
+}
+
+.timeline-next a {
+    color: #e6c76d;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: 260px;
+        padding-top: 3.6rem;
+    }
+
+    .page-tabs {
+        flex-wrap: wrap;
+    }
+
+    .page-tab {
+        flex: 1 1 calc(50% - 0.6rem);
+        max-width: none;
+        padding: 0.7rem;
+        font-size: 0.92rem;
+    }
+
+    .songs-grid,
+    .plays-section {
+        grid-template-columns: 1fr;
+    }
+
+    .songs-grid .release-section {
+        min-height: 190px;
+    }
+
+    .plays-section {
+        gap: 1rem;
+    }
+
+    .folded-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .folded-panel .panel-heading {
+        grid-column: 1;
+    }
+
+    .folded-story .album-note-cover {
+        width: 105px;
+        height: 105px;
+    }
+
+    .recordings-section {
+        padding: 1rem 0 0;
+        border-left: 0;
+        border-top: 1px solid rgba(212, 175, 55, 0.4);
+    }
+}
